@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qaamuus - Somali Dictionary</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: system-ui, -apple-system, sans-serif; }
+        .result-card { transition: all 0.2s ease-in-out; }
+        .result-card:hover { transform: translateY(-2px); box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 min-h-screen flex flex-col">
+    <header class="bg-white shadow-sm pt-12 pb-8 px-4 text-center">
+        <h1 class="text-4xl font-extrabold text-blue-900 mb-2 tracking-tight">Qaamuuska Soomaaliga</h1>
+        <p class="text-gray-500 text-lg">Raadi erayada iyo macnahooda si fudud</p>
+    </header>
+
+    <main class="flex-grow max-w-3xl w-full mx-auto px-4 py-8 -mt-6">
+        <div class="relative shadow-lg rounded-2xl bg-white mb-8">
+            <input 
+                type="text" 
+                id="searchInput" 
+                class="w-full px-6 py-5 text-xl bg-transparent border-0 focus:ring-4 focus:ring-blue-100 rounded-2xl outline-none transition-all"
+                placeholder="Geli erayga aad baadhayso..."
+                autocomplete="off"
+                spellcheck="false"
+            >
+            <div class="absolute inset-y-0 right-0 flex items-center pr-6 pointer-events-none">
+                <svg class="h-6 w-6 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                </svg>
+            </div>
+        </div>
+
+        <div id="resultsContainer" class="space-y-4"></div>
+
+        <div id="noResults" class="hidden text-center py-16">
+            <svg class="mx-auto h-12 w-12 text-gray-300 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+            </svg>
+            <h3 class="text-xl font-medium text-gray-900 mb-1">Eray lama helin</h3>
+            <p class="text-gray-500">Fadlan hubi higgaadda ama isku day eray kale.</p>
+        </div>
+    </main>
+
+    <footer class="text-center py-6 text-gray-400 text-sm">
+        <p>&copy; 2026 Qaamuus. All rights reserved.</p>
+    </footer>
+
+    <script type="module" src="./js/app.js"></script>
+</body>
+</html>
